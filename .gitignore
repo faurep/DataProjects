@@ -1,0 +1,21 @@
+# Secure environment variables
+.env
+.env.*
+
+# Data governance - ignore all local data assets
+data/
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Virtual environment block
+ds-env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE metadata
+.DS_Store
+.vscode/
